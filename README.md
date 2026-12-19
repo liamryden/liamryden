@@ -4,7 +4,7 @@ I'm in my second year studying Information Systems at Linnaeus University in Swe
 
 ## What I've built
 
-A few classmates and I built a movie app with Angular and Firebase. I worked on the watchlist, where you can rate a movie from 1 to 5 or leave it unrated. I used Angular Material for the dropdown on each movie card.
+**[MovieHub](https://moviehub-watchlist-demo.amusedberet32.chatgpt.site)** is a watchlist app we built with Angular and Firebase. I worked on saving movies to Firestore and rating them from one to five stars. Try rating *Spirited Away* in the demo. It uses sample data and resets when you refresh.
 
 ## Tools I use
 
