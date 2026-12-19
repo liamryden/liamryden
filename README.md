@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Liam
 
-<!--
-**liamryden/liamryden** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I study Information Systems at Linnaeus University in Sweden. I enjoy building web applications, from the interface people use to the code that stores and retrieves their data.
 
-Here are some ideas to get you started:
+## What I've built
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+In a team project, I worked on the watchlist for a movie app built with Angular and Firebase. I added a rating selector using Angular Material so users can rate films from one to five stars and see which ones they haven't rated yet.
+
+## Tools I use
+
+![Java, TypeScript, JavaScript, Angular, HTML, CSS, Firebase and Git](https://skillicons.dev/icons?i=java,ts,js,angular,html,css,firebase,git&perline=8)
+
+I also use SQL to query relational databases.
+
+## What's next
+
+I want to build a Java API for an Angular app and explore how to integrate AI into everyday workflows.
